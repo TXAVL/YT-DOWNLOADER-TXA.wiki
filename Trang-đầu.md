@@ -15,11 +15,11 @@ Welcome to the YT-DOWNLOADER-TXA wiki!
   - Trước tiên, có thể nói rằng bạn muốn tải xuống nội dung video không? **Chất lượng thấp hay cao? ** Hoặc mặt khác có lẽ bạn chỉ cần nhạc mp3 thui!
   - Nếu bạn đang tìm kiếm một trình tải xuống YouTube thực sự mạnh mẽ bao gồm những điều cơ bản và bao gồm những thứ hay ho, thì hãy đến với YT DOWNLOADER TXA!
   - [YT DOWNLOADER TXA](https://github.com/TXAVL/YT-DOWNLOADER-TXA) là 1 trình tải xuống video YT uy tín bậc nhất, sở dĩ như vậy là bởi:
-       > Nó có giao diện vô cùng đơn giản: 1 ô nhập url, 1 ô chọn đường dẫn, 1 thanh chọn chất lượng, 1 nút tải xuống, _v.v_
-       > Quá trình tải xuống thì vô cùng nhanh, chỉ cần dán url rồi chọn đường dẫn, chất lượng sau đó bấm Tải xuống và đợi đến lúc nó tải về là xong!
-       > Sau khi tải thành công 1 video thì nó sẽ thông báo ra tiêu đề, chất lượng, kích cỡ, tổng thời gian, **từ khóa** của video đó. K chỉ vậy nó còn lưu lại cái url vào bảng lịch sử bên dưới để nhận biết xem url nào đã tải hay chưa và tải _vào lúc nào_!
-       > Có thêm bảng cài đặt tính năng cho app như là màu nền, ktra cập nhật(**ngay trong app*), thông báo bằng giọng nói, _v.v_
-       > Và còn rất nhiều tính năng khác đang chờ bạn trải nghiệm.
+       > - Nó có giao diện vô cùng đơn giản: 1 ô nhập url, 1 ô chọn đường dẫn, 1 thanh chọn chất lượng, 1 nút tải xuống, _v.v_
+       > - Quá trình tải xuống thì vô cùng nhanh, chỉ cần dán url rồi chọn đường dẫn, chất lượng sau đó bấm Tải xuống và đợi đến lúc nó tải về là xong!
+       > - Sau khi tải thành công 1 video thì nó sẽ thông báo ra tiêu đề, chất lượng, kích cỡ, tổng thời gian, **từ khóa** của video đó. K chỉ vậy nó còn lưu lại cái url vào bảng lịch sử bên dưới để nhận biết xem url nào đã tải hay chưa và tải _vào lúc nào_!
+       > - Có thêm bảng cài đặt tính năng cho app như là màu nền, ktra cập nhật(**ngay trong app*), thông báo bằng giọng nói, _v.v_
+       > - Và còn rất nhiều tính năng khác đang chờ bạn trải nghiệm.
 ## REQUIREMENTS FOR RUN APP:
   - Hệ điều hành: _Windows 8 trở lên_
   - Chip: _Intel thế hệ thứ 4_
