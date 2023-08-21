@@ -1,6 +1,6 @@
 Welcome to the YT-DOWNLOADER-TXA wiki!
 
-## Một vài thông tin về trang web [YOUTUBE](https://youtube.com):
+## SOME INFO [YOUTUBE](https://youtube.com):
   - YouTube là một [nền tảng chia sẻ video trực tuyến](https://vi.wikipedia.org/wiki/D%E1%BB%8Bch_v%E1%BB%A5_l%C6%B0u_tr%E1%BB%AF_video) của [Mỹ](https://vi.wikipedia.org/wiki/M%E1%BB%B9) có trụ sở chính tại [San Bruno, California](https://vi.wikipedia.org/wiki/San_Bruno,_California). Nền tảng này được tạo ra vào tháng 2 năm 2005 bởi ba nhân viên cũ của [PayPal](https://vi.wikipedia.org/wiki/PayPal) — [Chad Hurley](https://vi.wikipedia.org/wiki/Chad_Hurley), [Steve Chen](https://vi.wikipedia.org/wiki/Steve_Chen) và [Jawed Karim](https://vi.wikipedia.org/wiki/Jawed_Karim) — đã được [Google](https://vi.wikipedia.org/wiki/Google) mua lại vào tháng 11 năm 2006 với giá 1,65 tỷ [đô la](https://vi.wikipedia.org/wiki/%C4%90%C3%B4_la_M%E1%BB%B9) [Mỹ](https://vi.wikipedia.org/wiki/Hoa_K%E1%BB%B3) và hiện hoạt động như một trong những [công ty con](https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_con) của [Google](https://vi.wikipedia.org/wiki/Google). YouTube là trang web được truy cập nhiều thứ hai sau [Google Tìm kiếm](https://vi.wikipedia.org/wiki/Google_T%C3%ACm_ki%E1%BA%BFm), theo xếp hạng của [Alexa Internet](https://vi.wikipedia.org/wiki/Alexa_Internet).[[8]](https://vi.wikipedia.org/wiki/YouTube#cite_note-topsites-8)
 
   - Trang web cho phép người dùng [tải lên](https://vi.wikipedia.org/wiki/T%E1%BA%A3i_l%C3%AAn), xem, chia sẻ, thêm vào danh sách phát, [báo cáo](https://vi.wikipedia.org/wiki/B%C3%A1o_c%C3%A1o) và nhận xét về [video](https://vi.wikipedia.org/wiki/Video), [đăng ký](https://vi.wikipedia.org/wiki/%C4%90%C4%83ng_k%C3%BD) người dùng khác và sử dụng công nghệ [WebM](https://vi.wikipedia.org/wiki/WebM), [H.264](https://vi.wikipedia.org/wiki/H.264)/[VP9](https://vi.wikipedia.org/wiki/VP9) và [Adobe Flash Player](https://vi.wikipedia.org/wiki/Adobe_Flash_Player) để hiển thị nhiều video [đa phương tiện](https://vi.wikipedia.org/wiki/%C4%90a_ph%C6%B0%C6%A1ng_ti%E1%BB%87n) do người dùng và [doanh nghiệp](https://vi.wikipedia.org/wiki/Doanh_nghi%E1%BB%87p) tạo ra.[[2]](https://vi.wikipedia.org/wiki/YouTube#cite_note-alexa-2) Nội dung có sẵn bao gồm video clip, đoạn chương trình truyền hình, [video âm nhạc](https://vi.wikipedia.org/wiki/Video_%C3%A2m_nh%E1%BA%A1c), [phim tài liệu](https://vi.wikipedia.org/wiki/Phim_t%C3%A0i_li%E1%BB%87u) ngắn và [tài liệu](https://vi.wikipedia.org/wiki/T%C3%A0i_li%E1%BB%87u), bản ghi âm, [đoạn giới thiệu phim](https://vi.wikipedia.org/wiki/Trailer) và các nội dung khác như viết [blog](https://vi.wikipedia.org/wiki/Blog) bằng video, video sáng tạo ngắn và video [giáo dục](https://vi.wikipedia.org/wiki/Gi%C3%A1o_d%E1%BB%A5c).
@@ -11,7 +11,7 @@ Welcome to the YT-DOWNLOADER-TXA wiki!
 
 > NGuồn tin: [WIKIPEDIA](https://vi.wikipedia.org/wiki/YouTube)
 
-### Bây giờ là thông tin về trình tải xuống video YT là gì?
+### what is Youtube?
   - Trước tiên, có thể nói rằng bạn muốn tải xuống nội dung video không? **Chất lượng thấp hay cao? ** Hoặc mặt khác có lẽ bạn chỉ cần nhạc mp3 thui!
   - Nếu bạn đang tìm kiếm một trình tải xuống YouTube thực sự mạnh mẽ bao gồm những điều cơ bản và bao gồm những thứ hay ho, thì hãy đến với YT DOWNLOADER TXA!
   - [YT DOWNLOADER TXA](https://github.com/TXAVL/YT-DOWNLOADER-TXA) là 1 trình tải xuống video YT uy tín bậc nhất, sở dĩ như vậy là bởi:
@@ -20,12 +20,12 @@ Welcome to the YT-DOWNLOADER-TXA wiki!
        > Sau khi tải thành công 1 video thì nó sẽ thông báo ra tiêu đề, chất lượng, kích cỡ, tổng thời gian, **từ khóa** của video đó. K chỉ vậy nó còn lưu lại cái url vào bảng lịch sử bên dưới để nhận biết xem url nào đã tải hay chưa và tải _vào lúc nào_!
        > Có thêm bảng cài đặt tính năng cho app như là màu nền, ktra cập nhật(**ngay trong app*), thông báo bằng giọng nói, _v.v_
        > Và còn rất nhiều tính năng khác đang chờ bạn trải nghiệm.
-## YÊU CẦU PHẦN CỨNG TỐI THIỂU:
+## REQUIREMENTS FOR RUN APP:
   - Hệ điều hành: _Windows 8 trở lên_
   - Chip: _Intel thế hệ thứ 4_
   - RAM: **Bao nhiêu thì tùy thích**
   - Card đồ họa: _DirectX-12_
-## Tải ở đâu:
+## Where download?:
  > Bạn có thể tải ngay trực tiếp tại[Phần RELEASE](https://github.com/TXAVL/YT-DOWNLOADER-TXA/releases) trên [GITHUB](https://github.com) hoặc là vô trang [YT TXA](https://bom.so/YouTube-Downloader) để lựa chọn nhiều phiên bản hơn mà tải nhé!!
 ## NGƯỜI TẠO RA - NHà phát triển(DEVELOPER):
 [ADMIN TXA](https://bom.so/FB_ADMIN)!
